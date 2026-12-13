@@ -44,3 +44,13 @@ The database contains 12 tables:
 
 ## Project Status
 Completed as a Computer Science database project.
+
+## Database Design
+
+### Entity Relationship Diagram (ERD)
+
+![Stardew Valley ERD](erd.png)
+
+### Relational Schema
+
+![Stardew Valley Relational Schema](relational_schema.png)
