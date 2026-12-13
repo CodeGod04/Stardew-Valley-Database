@@ -54,3 +54,12 @@ Completed as a Computer Science database project.
 ### Relational Schema
 
 ![Stardew Valley Relational Schema](relational_schema.png)
+
+## Key Features
+
+- Organizes crop information, including selling prices, seed costs, growth times, and harvest yields.
+- Tracks which seasons crops can be grown in.
+- Stores crop quality levels and their price multipliers.
+- Models processing recipes, equipment, and artisan goods.
+- Connects crops and artisan goods to applicable perks.
+- Uses primary keys, foreign keys, and junction tables to organize relationships between data.
